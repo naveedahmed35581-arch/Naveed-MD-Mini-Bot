@@ -61,6 +61,11 @@
 
 **NAVEED MD OFFICIAL:** https://whatsapp.com/channel/0029VbAQ9uwLdQed2GwbY60a
 
+## 🐙 GitHub — Naveed GitHub
+
+**GitHub Profile:** https://github.com/naveedahmed35581-arch
+**This Repo:** https://github.com/naveedahmed35581-arch/Naveed-MD-Mini-Bot
+
 ## 📞 Contact
 
 **Owner:** Naveed Ahmed
@@ -68,6 +73,6 @@
 
 ## 🔍 Keywords
 
-Naveed MD Mini, Naveed MD, WhatsApp bot, WhatsApp bot pairing, pair code, WhatsApp MD bot, free WhatsApp bot, Naveed bot, MD Mini bot, WhatsApp pairing code generator
+Naveed MD Mini, Naveed MD, naveed-github, Naveed GitHub, naveed-mini, WhatsApp bot, WhatsApp bot pairing, pair code, pair-code, WhatsApp MD bot, whatsapp-md-bot, free WhatsApp bot, Naveed bot, MD Mini bot, WhatsApp pairing code generator, song downloader, video downloader, tiktok downloader
 
 ✨ ᴘᴏᴡᴇʀ ʙʏ ɴᴀᴠᴇᴇᴅ ᴍᴅ ᴍɪɴɪ ʙᴏᴛ ✨
