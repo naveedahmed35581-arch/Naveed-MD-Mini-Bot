@@ -1,5 +1,12 @@
 # 👑 NAVEED MD MINI — WhatsApp Bot
 
+<p align="center">
+<a href="https://github.com/naveedahmed35581-arch/Naveed-MD-Mini-Bot/stargazers"><img src="https://img.shields.io/github/stars/naveedahmed35581-arch/Naveed-MD-Mini-Bot?style=for-the-badge&logo=github" alt="Stars"></a>
+<a href="https://github.com/naveedahmed35581-arch/Naveed-MD-Mini-Bot/fork"><img src="https://img.shields.io/github/forks/naveedahmed35581-arch/Naveed-MD-Mini-Bot?style=for-the-badge&logo=github" alt="Forks"></a>
+<a href="https://naveed-site-six.vercel.app/"><img src="https://img.shields.io/badge/PAIR-VERCEL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Pair Vercel"></a>
+<a href="https://naveed-k1uu.onrender.com/"><img src="https://img.shields.io/badge/PAIR-RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Pair Render"></a>
+</p>
+
 **Naveed MD Mini is a free multi-session WhatsApp bot. Pair your WhatsApp number with a pairing code and connect the bot in minutes — no coding needed. Download songs, videos, dramas, movies, TikTok, Instagram, Facebook and YouTube videos, use AI chat, stickers, fun commands, channel tools and more. Join thousands of users using Naveed MD Mini, the best free WhatsApp MD bot in 2026.**
 
 ## 🔗 Pair Your WhatsApp — Connect Bot
