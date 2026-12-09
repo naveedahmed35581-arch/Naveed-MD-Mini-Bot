@@ -1,6 +1,6 @@
 # 👑 NAVEED MD MINI — WhatsApp Bot
 
-**Naveed MD Mini** is a free multi-session WhatsApp bot. Pair your WhatsApp number with a pairing code and connect the bot in minutes — no coding needed.
+**Naveed MD Mini is a free multi-session WhatsApp bot. Pair your WhatsApp number with a pairing code and connect the bot in minutes — no coding needed. Download songs, videos, dramas, movies, TikTok, Instagram, Facebook and YouTube videos, use AI chat, stickers, fun commands, channel tools and more. Join thousands of users using Naveed MD Mini, the best free WhatsApp MD bot in 2026.**
 
 ## 🔗 Pair Your WhatsApp — Connect Bot
 
