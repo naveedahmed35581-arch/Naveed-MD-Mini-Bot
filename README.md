@@ -73,6 +73,6 @@
 
 ## 🔍 Keywords
 
-Naveed MD Mini, Naveed MD, naveed-github, Naveed GitHub, naveed-mini, WhatsApp bot, WhatsApp bot pairing, pair code, pair-code, WhatsApp MD bot, whatsapp-md-bot, free WhatsApp bot, Naveed bot, MD Mini bot, WhatsApp pairing code generator, song downloader, video downloader, tiktok downloader
+Naveed MD Mini, Naveed MD, naveed-github, Naveed GitHub, naveed-mini, WhatsApp bot, WhatsApp bot pairing, pair code, pair-code, WhatsApp MD bot, whatsapp-md-bot, free WhatsApp bot, Naveed bot, MD Mini bot, WhatsApp pairing code generator, song downloader, video downloader, tiktok downloader, server, bot server, pair server
 
 ✨ ᴘᴏᴡᴇʀ ʙʏ ɴᴀᴠᴇᴇᴅ ᴍᴅ ᴍɪɴɪ ʙᴏᴛ ✨
