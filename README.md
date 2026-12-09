@@ -4,6 +4,11 @@
 
 ## 🔗 Pair Your WhatsApp — Connect Bot
 
+| Pair Site | Button |
+|---|---|
+| **Vercel** | [🔗 Pair on Vercel — Open Pair Page](https://naveed-site-six.vercel.app/) |
+| **Render** | [🔗 Pair on Render — Open Pair Page](https://naveed-k1uu.onrender.com) |
+
 **Pair Site (Vercel):** https://naveed-site-six.vercel.app/
 **Pair Site (Render):** https://naveed-k1uu.onrender.com
 
@@ -22,6 +27,28 @@
 - 🤖 AI chat, stickers, fun commands
 - 📢 Channel forward, auto-react and more
 - 🔐 Multi-session — many numbers can connect
+
+## ⌨️ Main Commands
+
+| Command | What it does |
+|---|---|
+| `.menu` | Show full bot menu |
+| `.alive` | Check bot is alive |
+| `.ping` | Check bot speed |
+| `.pair <number>` | Get pairing code from WhatsApp |
+| `.song <name>` | Download song audio |
+| `.video <name>` | Download video |
+| `.tiktok <link>` | Download TikTok video |
+| `.movie <name>` | Search and send movie |
+| `.drama <name>` | Download drama episode |
+| `.sticker` | Make sticker from image |
+| `.ai <text>` | Ask AI anything |
+| `.antiviewonce on` | Auto-save view-once photos/videos to inbox |
+| `.vv` | View a view-once message again |
+| `.autostatus` | Auto-save statuses — reply to a status with nice / ❤️ to save it |
+| `.chforward` | Forward media to the official channel |
+| `.jid <channel link>` | Get a channel JID |
+| `.owner` | Bot owner info |
 
 ## 📢 Official Channel
 
